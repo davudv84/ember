@@ -1,0 +1,13 @@
+/data/
+.venv/
+.claude-flow/
+__pycache__/
+.DS_Store
+node_modules/
+.vercel/
+.claude/
+.env*
+*.pt
+*.tif
+*.npy
+*.log
